@@ -1,0 +1,22 @@
+﻿@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+@{
+}
+
+
+@model Student
+<h1>Show Page</h1>
+
+<form method="post" asp-controller="Hamza"  asp-action="SaveData" >
+    <label asp-for="Username"></label><br />
+    <input asp-for="Username" name="username" placeholder="enter your username" /><br/>
+    <span asp-validation-for="Username" class="text-danger"></span><br />
+    <label asp-for="Email"></label><br />
+    <input asp-for="Email" name="email" placeholder="enter your email" /><br />
+    <span asp-validation-for="Email" class="text-danger"></span><br />
+    <label asp-for="Password"></label><br />
+    <input asp-for="Password" name="password" placeholder="enter your password" /><br />
+    <span asp-validation-for="Password" class="text-danger"></span><br />
+    <button type="submit" >submit</button>
+</form>
