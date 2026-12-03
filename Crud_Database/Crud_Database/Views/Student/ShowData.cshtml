@@ -1,0 +1,23 @@
+﻿@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+@{
+}
+
+
+@model IEnumerable<Crud_Database.Models.Student>
+
+
+
+@foreach(var data in Model)
+{
+    <h1>@data.Id</h1>
+    <h1>@data.Name</h1>
+    <h1>@data.Email</h1>
+    <h1>@data.Age</h1>
+    <h1>@data.Password</h1>
+
+
+
+
+}
