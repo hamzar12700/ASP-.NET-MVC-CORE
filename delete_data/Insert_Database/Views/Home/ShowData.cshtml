@@ -1,0 +1,54 @@
+﻿@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+@{
+}
+
+ @model IEnumerable<Insert_Database.Models.Student> 
+
+
+
+     <h1>Student Records</h1>
+
+
+    <table class="table">
+        <thead class="thead-dark">
+            <tr>
+                <th scope="col">ID</th>
+                <th scope="col">Name</th>
+                <th scope="col">Email</th>
+            <th scope="col">Age</th>
+            <th scope="col">Password</th>
+            <th scope="col">Actions</th>
+            <th scope="col">Update Records</th>
+                
+            </tr>
+        </thead>
+        <tbody>
+         @foreach(var data in Model)
+        { 
+            
+        <tr>
+            <td scope="row">@data.Id</td>
+                <td>@data.Name</td>
+               
+                <td>@data.Email</td>
+                <td>@data.Age</td>
+                <td>@data.Password</td>
+                <td>
+                    @* <button class="btn btn-danger" >Delete</button> *@
+                    @Html.ActionLink("Delete" , "DeleteData"  , new { id = data.Id})
+                </td>
+                <td>
+                    <button class="btn btn-success">Update</button>
+                </td>
+            
+            </tr>
+         } 
+        </tbody>
+    </table>
+
+    
+
+
+
